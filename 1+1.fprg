@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="1+1"/>
+        <attribute name="authors" value="8Taq"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-09 03:04:02 "/>
+        <attribute name="created" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMDk7IjAyOjQzOjQ0ICI7MjMyNA=="/>
+        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMDk7IjAzOjA0OjAyICI7MjsyNDI1"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="10+10" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
