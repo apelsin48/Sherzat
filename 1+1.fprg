@@ -4,14 +4,12 @@
         <attribute name="name" value="1+1"/>
         <attribute name="authors" value="8Taq"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-09 03:04:02 "/>
+        <attribute name="saved" value="2026-12-09 03:28:13 "/>
         <attribute name="created" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMDk7IjAyOjQzOjQ0ICI7MjMyNA=="/>
-        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMDk7IjAzOjA0OjAyICI7MjsyNDI1"/>
+        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMDk7IjAzOjI4OjEzICI7NTsyNDM2"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
-        <body>
-            <output expression="10+10" newline="True"/>
-        </body>
+        <body/>
     </function>
 </flowgorithm>
